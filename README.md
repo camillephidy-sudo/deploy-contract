@@ -9,8 +9,6 @@ The **Faucet** contract allows users to:
 - Send ETH to the faucet via the receive function
 - Anyone can interact with it (no authentication required)
 
-This is a learning project for the Alchemy University Bootcamp.
-
 ## Prerequisites
 
 - Node.js (v14 or higher recommended)
@@ -203,6 +201,3 @@ npm install
 - [Alchemy University](https://www.alchemy.com/university)
 - [Sepolia Faucets](https://sepoliafaucet.com/)
 
-## License
-
-This project is for educational purposes as part of the Alchemy University Bootcamp.
